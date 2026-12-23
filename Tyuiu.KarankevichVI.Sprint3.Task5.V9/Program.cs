@@ -1,6 +1,6 @@
-﻿using Tyuiu.KarankevichVI.Sprint3.Task4.V11.Lib;
+﻿using Tyuiu.KarankevichVI.Sprint3.Task5.V9.Lib;
 
-namespace Tyuiu.KarankevichVI.Sprint3.Task4.V11
+namespace Tyuiu.KarankevichVI.Sprint3.Task5.V9
 {
     internal class Program
     {
@@ -8,33 +8,37 @@ namespace Tyuiu.KarankevichVI.Sprint3.Task4.V11
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #3 | Выполнил: Каранкевич В. И. | Вариант 11";
+            Console.Title = "Спринт #3 | Выполнил: Каранкевич В. И. | Вариант 9";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #3                                                               *");
-            Console.WriteLine("* Тема: Использование операторов continue и break в циклах                *");
-            Console.WriteLine("* Задание #4                                                              *");
-            Console.WriteLine("* Вариант #11                                                             *");
+            Console.WriteLine("* Тема: Вложенные циклы                                                   *");
+            Console.WriteLine("* Задание #5                                                              *");
+            Console.WriteLine("* Вариант #9                                                              *");
             Console.WriteLine("* Выполнил: Каранкевич В. И.                                              *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* На отрезке, где x принимает значения от -5 до 5, вычислить значение     *");
-            Console.WriteLine("* функции y=x/(sin(x) - x)+2. При х = 0 пропустить значение. Полученные   *");
-            Console.WriteLine("* значения перемножать.                                                   *");
+            Console.WriteLine("* Вычислить сумму сумм ряда по формуле, при х = 5                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
-            int startValue = -5;
-            int stopValue = 5;
+            int x = 5;
+            int startValue1 = 1;
+            int stopValue1 = 3;
+            int startValue2 = 1;
+            int stopValue2 = 14;
 
-            Console.WriteLine("Старт шага = " + startValue);
-            Console.WriteLine("Конец шага = " + stopValue);
+            Console.WriteLine("Переменная X = " + x);
+            Console.WriteLine("Старт шага первой суммы ряда = " + startValue1);
+            Console.WriteLine("Конец шага первой суммы ряда = " + stopValue1);
+            Console.WriteLine("Старт шага второй суммы ряда = " + startValue2);
+            Console.WriteLine("Конец шага второй суммы ряда = " + stopValue2);
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            Console.WriteLine("Произведение ряда = " + ds.Calculate(startValue, stopValue));
+            Console.WriteLine("Сумма сумм ряда = " + ds.GetSumSumSeries(x, startValue1, startValue2, stopValue1, stopValue2));
             Console.ReadKey();
         }
     }

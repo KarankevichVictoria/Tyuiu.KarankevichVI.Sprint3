@@ -1,20 +1,23 @@
-﻿using Tyuiu.KarankevichVI.Sprint3.Task4.V11.Lib;
+﻿using Tyuiu.KarankevichVI.Sprint3.Task5.V9.Lib;
 
-namespace Tyuiu.KarankevichVI.Sprint3.Task4.V11.Test
+namespace Tyuiu.KarankevichVI.Sprint3.Task5.V9.Test
 {
     [TestClass]
     public class DataServiceTest
     {
         [TestMethod]
-        public void ValidCalculate()
+        public void ValidGetSumSumSeries()
         {
             DataService ds = new DataService();
 
-            int startValue = -5;
-            int stopValue = 5;
+            int x = 5;
+            int startValue1 = 1;
+            int stopValue1 = 3;
+            int startValue2 = 1;
+            int stopValue2 = 14;
 
-            double res = ds.Calculate(startValue, stopValue);
-            double wait = 0.84;
+            double res = ds.GetSumSumSeries(x, startValue1, startValue2, stopValue1, stopValue2);
+            double wait = 231.235;
 
             Assert.AreEqual(wait, res);
         }
